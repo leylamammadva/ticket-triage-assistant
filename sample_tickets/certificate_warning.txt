@@ -1,0 +1,5 @@
+Subject: Browser warning
+
+When I open the portal from the hotel Wi-Fi, Chrome shows "Your connection is not
+private" and NET::ERR_CERT_AUTHORITY_INVALID. At the office it opens normally.
+Should I just click proceed?
